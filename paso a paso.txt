@@ -1,0 +1,65 @@
+Interfaz de entrenamiento de IA para desgloce de BO con finalidad de crear dataset para control
+
+BO x pasos:
+1- Solicitud de Link del BO
+2- Solicitar hacer Click en la posicion donde se encuentra el calendario
+3- Solicitar al usuario la posicion del boton a descargar
+4- Abrir carpeta de descarga y convertir PDF en txt
+5- Cargar BO en interfaz
+6- Division de BO por DOCRES
+7- Desglose de DOCRES
+8- Realizacion de DATASET x DOCRES
+9- Solicitud de reportes M4
+10- Reporte final con analisis y grafico
+
+
+ Generacion de datos para entrenar IA - Modelo NER (Reconocimiento de Entidades Nombradas (Named Entity Recognition))
+
+Objetivo:
+	Nuestro objetivo es generar una base de datos con informacion determinada para poder entrenar nuestro modelo de IA
+
+	Reconocimiento de documentos oficiales firmados del Boletin Oficial
+	
+	Identificacion de los distintos tipos de tramite que corresponden a cada Documento
+
+	Analitica de cada Documento con su respectivo desgloce de informacion interna (Numero de Documento, Fecha, Visto, Articulos)
+
+	Formulacion de DATASET
+
+	Reporte M4 para comparativa
+
+
+Progreso:
+	Nos encontramos en la etapa de generar la informacion necesaria para que el modelo a entrenar resulte eficiente 
+	Ya contamos con una interfaz grafica para facilitar y agilizar la ardua tarea de generar la informacion necesaria para entrenar
+
+
+
+Proyecto_Etiquetado_IA/
+├── 1. Módulos Principales (Archivos .py)
+│   ├── main_app.py           # App principal, lógica de UI           - [ESTABLE]
+│   ├── ui_utils.py           # Constructor de UI                   - [ESTABLE]
+│   ├── database_manager.py   # Conexión a DB                       - [ESTABLE (Ruta Dinámica)]
+│   ├── training_window.py    # UI de Entrenamiento                 - [REALIZADO]
+│   ├── gestion_windows.py    # UI de Gestión (Etiquetas, Tipos)    - [REALIZADO]
+│   └── (Otros: downloader, etc)                               - [PENDIENTE (Stubs)]
+│
+├── 2. Pruebas de Estabilización (En Progreso)
+│   ├── 2.1. Despliegue en nuevo PC (Pruebas)
+│   │   ├── Sincronizar Caché (__pycache__)            - [PENDIENTE (Causa del error)]
+│   │   └── Verificar Archivos (DB, Modelo)           - [PENDIENTE]
+│   │
+│   ├── 2.2. Funcionalidad del Botón "Usar Texto"       - [REALIZADO (Corregido)]
+│   ├── 2.3. Funcionalidad del "NER" (Predicción)       - [REALIZADO (Corregido)]
+│   ├── 2.4. Funcionalidad de Guardado (UUIDs)          - [REALIZADO (Corregido)]
+│   ├── 2.5. Funcionalidad de Interfaz (QSplitter)      - [REALIZADO (Corregido)]
+│   └── 2.6. Visor de Base de Datos (Gestión)           - [REALIZADO (Corregido)]
+│
+└── 3. Hoja de Ruta Futura (Nuevas Funciones)
+├── 3.1. Gestión de Sub-Etiquetas (UI dedicada)     - [PENDIENTE]
+├── 3.2. Entrenamiento Modelo Segmentación        - [PENDIENTE]
+├── 3.3. Herramienta: Convertidor PDF a TXT         - [PENDIENTE]
+├── 3.4. Herramienta: Bot de Descarga (Coordenadas) - [PENDIENTE]
+├── 3.5. Arquitectura de Modelos Múltiples        - [PENDIENTE]
+├── 3.6. Asistente de Entrenamiento (Active Learning) - [PENDIENTE]
+└── 3.7. Entrenamiento Jerárquico (Usar JSON/UUIDs) - [PENDIENTE]
